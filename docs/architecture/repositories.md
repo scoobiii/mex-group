@@ -13,3 +13,8 @@
 | turbix | Turbinas e engenharia energética | Não publicar dados de clientes sem autorização |
 
 Repositório não equivale a pessoa jurídica. Visibilidade GitHub não é alterada por estes documentos. Não declarar CNPJ, licença, certificação, contrato, financiamento ou desempenho sem evidência.
+
+
+## OIX — unidade de computação óptica
+
+OIX é a unidade de pesquisa e engenharia fotônica do portfólio. Atua em software mobile ARM64, simulação de circuitos fotônicos, redes MZI, PIC layout e pesquisa de aceleradores híbridos. Não implica existência de chip fotônico fabricado ou desempenho físico validado.
