@@ -25,6 +25,7 @@ Ecossistema empresarial brasileiro de energia, infraestrutura digital, semicondu
 | [mex-ai](https://github.com/scoobiii/mex-ai) | Rede de agentes e automação |
 | [turbix](https://github.com/scoobiii/turbix) | Turbinas e engenharia energética |
 | [mex-capital](https://github.com/scoobiii/mex-capital) | Finanças corporativas e captação |
+| [oix](https://github.com/scoobiii/oix) | Computação óptica e fotônica |
 
 ## Documentos centrais
 
