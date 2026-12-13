@@ -1,0 +1,31 @@
+version: 1
+status: proposed_not_deployed
+defaults:
+  tool_access: deny
+  network_access: deny
+  external_side_effects: require_human_approval
+  production_access: deny
+  secrets_in_prompts_or_git: forbidden
+autonomy:
+  low_risk_reversible:
+    examples: [summarize, classify, draft, local_test, read_only_analysis]
+    mode: delegated_with_audit
+  medium_risk:
+    examples: [create_branch, open_pull_request, modify_nonproduction_docs, run_sandboxed_tests]
+    mode: approval_or_scoped_allowlist
+  high_risk:
+    examples: [merge, production_deploy, spend_money, sign_contract, submit_filing, change_permissions, delete_data, operate_equipment]
+    mode: explicit_human_approval_each_action
+validation:
+  independent_reviewer_required: true
+  vuc_states: [PASS, FAIL, UNVERIFIED]
+  pass_requires_reproducible_evidence: true
+  missing_evidence_state: UNVERIFIED
+  creator_can_be_sole_validator: false
+memory:
+  scope: project
+  store_secrets: false
+  store_sensitive_personal_data: false
+  require_source_and_timestamp: true
+audit:
+  record: [actor, agent_id, task_id, project_id, tool, inputs_digest, outputs_digest, timestamp, approval_id, evidence_refs]
