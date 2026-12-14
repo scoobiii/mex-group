@@ -25,6 +25,7 @@ Ecossistema empresarial brasileiro de energia, infraestrutura digital, semicondu
 | [mex-ai](https://github.com/scoobiii/mex-ai) | Rede de agentes e automação |
 | [turbix](https://github.com/scoobiii/turbix) | Turbinas e engenharia energética |
 | [mex-capital](https://github.com/scoobiii/mex-capital) | Finanças corporativas e captação |
+| [oix](https://github.com/scoobiii/oix) | Computação óptica e fotônica |
 
 ## Documentos centrais
 
@@ -40,3 +41,10 @@ Ecossistema empresarial brasileiro de energia, infraestrutura digital, semicondu
 4. CAPEX e OPEX são estimativas até validação por engenharia, fornecedores e propostas comerciais.
 5. Alterações relevantes passam por revisão, testes e aprovação.
 
+## Gestão da unidade — MEX Workforce
+
+- [Landing page de gestão](./docs/management/index.html)
+- [Charter, autonomia e limites](./docs/management/TEAM-CHARTER.md)
+- [Metas e scorecard](./docs/management/UNIT-GOALS.md)
+
+As personas são agentes digitais fictícios. Metas são propostas; indicadores sem evidência permanecem UNVERIFIED. Aprovações de alto impacto permanecem humanas.
