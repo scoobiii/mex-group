@@ -63,7 +63,7 @@ Equity story deve distinguir visão de execução. Data room contém documentos 
 | Valuation | SOTP/DCF e sensitivities | MEX Capital + assessor | revisão externa |
 | RI | deck, teaser, Q&A e data room | MEX Capital | aprovação formal |
 
-## 10. Conclusão
+## 10. Modelo executável e rastreabilidade\nO primeiro motor de planejamento integrado foi aberto em [MEX Capital PR #6](https://github.com/scoobiii/mex-capital/pull/6), com premissas históricas, estrutura de inputs, motor Python, testes e workflow CI. O motor bloqueia cálculo quando faltam balanço de abertura ou drivers anuais. Ele é uma camada de planejamento simplificada, não um razão contábil nem modelo IFRS completo; ainda requer execução dos testes no CI, dados reais conciliados, detalhamento de capital de giro, leases, tributos diferidos, dívida por instrumento, consolidação e revisão profissional.\n\n## 11. Conclusão
 A MEX tem uma arquitetura estratégica e metas de longo prazo recuperadas do histórico, mas o BP ainda é uma tese de planejamento, não um plano de investimento pronto para capital institucional. A prioridade não é inflar o valuation: é fechar os dados primários, construir o modelo integrado, comprovar o backlog, amadurecer os projetos via FEL e estabelecer controles contábeis e societários. A transição para uma narrativa de investimento deve ser condicionada à evidência.
 
 ## Basis and limitations
